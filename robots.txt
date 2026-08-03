@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.alnukhba-moving.com/sitemap.xml
+Disallow: /assets/

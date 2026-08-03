@@ -1,0 +1,23 @@
+{
+  "name": "شركة المودة",
+  "short_name": "النخبة نقل عفش",
+  "description": "أفضل شركة نقل عفش وتغليف أثاث في الكويت",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "assets/images/hero-moving.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/hero-moving.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
