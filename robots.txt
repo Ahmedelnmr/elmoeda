@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.alnukhba-moving.com/sitemap.xml
+Sitemap: https://www.almawada-ku.online/sitemap.xml
 Disallow: /assets/
