@@ -15,13 +15,24 @@
     animationThreshold: 0.15,
   };
 
-  // ---- Utility: GTM DataLayer Push ----
+  // ---- Utility: GTM DataLayer Push & Google Ads Conversion Tracking ----
   function trackEvent(eventName, params) {
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({
       event: eventName,
       ...params,
     });
+
+    // Trigger Google Ads Conversion on Call, WhatsApp, or Form Submit
+    if (['click_call', 'click_whatsapp', 'form_submit', 'quote_request'].includes(eventName)) {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'conversion', {
+          'send_to': 'AW-18369474075/Wd9xCIu-kdwcEJvcn7dE',
+          'value': 1.0,
+          'currency': 'EGP'
+        });
+      }
+    }
   }
 
   // ---- DOM Ready ----
